@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praise Panel - Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 18px;
+            padding: 48px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+        }
+        h1 {
+            font-size: 34px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+        .subtitle {
+            font-size: 15px;
+            color: #86868b;
+            margin-bottom: 32px;
+        }
+        h2 {
+            font-size: 22px;
+            font-weight: 600;
+            margin-top: 36px;
+            margin-bottom: 12px;
+            color: #1d1d1f;
+        }
+        p, li {
+            font-size: 15px;
+            color: #424245;
+            margin-bottom: 12px;
+        }
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+        }
+        li {
+            margin-bottom: 6px;
+        }
+        .highlight {
+            background: #f0f0ff;
+            border-left: 4px solid #6e56cf;
+            padding: 16px 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 20px 0;
+        }
+        .highlight p {
+            margin-bottom: 0;
+            color: #1d1d1f;
+            font-weight: 500;
+        }
+        a {
+            color: #6e56cf;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #e8e8ed;
+            font-size: 13px;
+            color: #86868b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy</h1>
+        <p class="subtitle">Praise Panel &mdash; Last updated: March 14, 2026</p>
+
+        <h2>Introduction</h2>
+        <p>Praise Panel ("the App") is developed by Brandon Clement ("we," "us," or "our"). We are committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.</p>
+
+        <div class="highlight">
+            <p>Praise Panel is designed with privacy in mind. Your worship leader data stays on your devices and in your private Supabase account. We do not sell your data to third parties.</p>
+        </div>
+
+        <h2>Information We Collect</h2>
+        <p>Praise Panel collects the following types of information:</p>
+        <ul>
+            <li><strong>Account Information:</strong> If you create an account, we collect your email address for authentication purposes. If you sign in via Planning Center, we receive your name and email from your Planning Center profile.</li>
+            <li><strong>Worship Leader Data:</strong> Names, roles, and photos of worship leaders you add to the app. This data is stored locally on your device and, if you enable sync, in your private Supabase database.</li>
+            <li><strong>Display Preferences:</strong> Your app settings such as accent color, background theme, and display box configurations.</li>
+            <li><strong>Subscription Information:</strong> Purchase and subscription status is managed entirely by Apple through StoreKit. We do not collect or store payment information.</li>
+        </ul>
+
+        <h2>How We Use Your Information</h2>
+        <p>We use the information we collect to:</p>
+        <ul>
+            <li>Provide and maintain the App's core functionality (displaying worship leader information)</li>
+            <li>Sync your data across your devices (Mac, iPad, Apple TV) when you opt in</li>
+            <li>Authenticate your account and manage your subscription</li>
+            <li>Connect to Planning Center Online to import service and team data (premium feature, requires your explicit authorization)</li>
+        </ul>
+
+        <h2>Planning Center Integration</h2>
+        <p>If you choose to connect your Planning Center account (a premium feature), the App uses OAuth 2.0 with PKCE to securely authenticate with Planning Center. We access:</p>
+        <ul>
+            <li>Your Planning Center user profile (name and email)</li>
+            <li>Your organization's service planning data</li>
+        </ul>
+        <p>We do not store your Planning Center credentials. You can disconnect your Planning Center account at any time from the App's settings.</p>
+
+        <h2>Data Storage &amp; Security</h2>
+        <ul>
+            <li><strong>Local Storage:</strong> Worship leader data, photos, and preferences are stored locally on your device using standard app storage.</li>
+            <li><strong>Cloud Sync:</strong> If you enable sync, your data is stored in a Supabase-hosted PostgreSQL database secured with Row Level Security (RLS), meaning only your authenticated account can access your data.</li>
+            <li><strong>Encryption:</strong> All network communications use TLS 1.3 encryption. Data at rest in Supabase is encrypted using AES-256.</li>
+            <li><strong>Photos:</strong> Leader photos are stored locally on your device. When synced, photo data is transmitted securely to your private cloud storage.</li>
+        </ul>
+
+        <h2>Data Sharing</h2>
+        <p>We do not sell, trade, or rent your personal information to third parties. Your data may be shared only in the following circumstances:</p>
+        <ul>
+            <li><strong>With your consent:</strong> When you explicitly connect third-party services like Planning Center.</li>
+            <li><strong>Service providers:</strong> We use Supabase for cloud database hosting. Supabase processes data on our behalf under strict data protection agreements.</li>
+            <li><strong>Legal requirements:</strong> If required by law, regulation, or legal process.</li>
+        </ul>
+
+        <h2>Your Rights</h2>
+        <p>You have the right to:</p>
+        <ul>
+            <li><strong>Access</strong> your personal data stored in the App</li>
+            <li><strong>Delete</strong> your account and all associated data at any time</li>
+            <li><strong>Export</strong> your data from the App</li>
+            <li><strong>Disconnect</strong> third-party integrations (Planning Center) at any time</li>
+            <li><strong>Opt out</strong> of cloud sync and keep your data local-only</li>
+        </ul>
+
+        <h2>Children's Privacy</h2>
+        <p>Praise Panel is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe we have collected information from a child under 13, please contact us immediately.</p>
+
+        <h2>Third-Party Services</h2>
+        <p>The App may integrate with the following third-party services:</p>
+        <ul>
+            <li><strong>Apple StoreKit:</strong> For subscription and in-app purchase management. Subject to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+            <li><strong>Supabase:</strong> For cloud data sync and authentication. Subject to <a href="https://supabase.com/privacy">Supabase's Privacy Policy</a>.</li>
+            <li><strong>Planning Center Online:</strong> For worship service planning integration (optional, premium). Subject to <a href="https://planning.center/privacy">Planning Center's Privacy Policy</a>.</li>
+        </ul>
+
+        <h2>Data Retention</h2>
+        <p>Your data is retained as long as you have an active account. If you delete your account, all associated cloud data will be permanently removed within 30 days. Local data on your devices is removed when you uninstall the App.</p>
+
+        <h2>California Residents (CCPA)</h2>
+        <p>If you are a California resident, you have additional rights under the California Consumer Privacy Act (CCPA), including the right to know what personal information is collected, request deletion, and opt out of the sale of personal information. We do not sell personal information.</p>
+
+        <h2>European Residents (GDPR)</h2>
+        <p>If you are a resident of the European Economic Area (EEA), you have rights under the General Data Protection Regulation (GDPR), including the right to access, rectify, erase, restrict processing, and data portability. Our legal basis for processing is your consent and the performance of the contract (providing the App).</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated "Last updated" date. Continued use of the App after changes constitutes acceptance of the revised policy.</p>
+
+        <h2>Contact Us</h2>
+        <p>If you have questions about this Privacy Policy or your data, please contact us:</p>
+        <ul>
+            <li><strong>Developer:</strong> Brandon Clement</li>
+            <li><strong>Email:</strong> <a href="mailto:praisepanel@gmail.com">praisepanel@gmail.com</a></li>
+        </ul>
+
+        <div class="footer">
+            <p>&copy; 2026 Brandon Clement. All rights reserved.</p>
+            <p>Praise Panel is available on macOS, iPadOS, and tvOS.</p>
+        </div>
+    </div>
+</body>
+</html>
