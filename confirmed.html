@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Confirmed - Praise Panel</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgb(13, 10, 18);
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Rounded', 'SF Pro Display', system-ui, sans-serif;
+            color: white;
+            overflow: hidden;
+        }
+        .bg-bloom-1 {
+            position: fixed; top: -20%; left: -10%;
+            width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(102, 77, 255, 0.15), transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .bg-bloom-2 {
+            position: fixed; bottom: -20%; right: -10%;
+            width: 500px; height: 500px;
+            background: radial-gradient(circle, rgba(128, 51, 230, 0.1), transparent 70%);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .card {
+            position: relative; z-index: 1;
+            text-align: center;
+            padding: 48px 40px;
+            max-width: 440px;
+            background: linear-gradient(135deg, rgba(26, 23, 38, 0.8), rgba(15, 13, 23, 0.9));
+            border: 1px solid rgba(102, 77, 255, 0.25);
+            border-radius: 24px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 40px rgba(102, 77, 255, 0.1);
+            animation: scaleIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        @keyframes scaleIn {
+            from { opacity: 0; transform: scale(0.85); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .checkmark {
+            width: 80px; height: 80px;
+            margin: 0 auto 24px;
+            background: linear-gradient(135deg, rgba(102, 77, 255, 0.2), rgba(102, 77, 255, 0.05));
+            border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            animation: pulse 2s ease-in-out infinite alternate;
+        }
+        @keyframes pulse {
+            from { box-shadow: 0 0 20px rgba(102, 77, 255, 0.2); }
+            to { box-shadow: 0 0 35px rgba(102, 77, 255, 0.35); }
+        }
+        .checkmark svg {
+            width: 40px; height: 40px;
+            stroke: rgb(102, 77, 255);
+            stroke-width: 3;
+            fill: none;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+        p {
+            font-size: 16px;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+        .subtext {
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.35);
+            margin-top: 24px;
+        }
+        .brand {
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: rgba(102, 77, 255, 0.6);
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-bloom-1"></div>
+    <div class="bg-bloom-2"></div>
+    <div class="card">
+        <div class="brand">PRAISE PANEL</div>
+        <div class="checkmark">
+            <svg viewBox="0 0 24 24">
+                <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+        </div>
+        <h1>Email Confirmed!</h1>
+        <p>Your account is ready to go.</p>
+        <p>Head back to the app and sign in.</p>
+        <div class="subtext">You can close this page.</div>
+    </div>
+</body>
+</html>
